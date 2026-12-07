@@ -20,5 +20,12 @@
 - **Lưu trữ dữ liệu:** SQLite (`Microsoft.Data.Sqlite`)
 
 ## 📸 Hình ảnh giao diện (Cập nhật tiến độ)
-<img width="464" height="632" alt="image" src="https://github.com/user-attachments/assets/c1cb336f-0eab-4ee4-8065-c2ac937d1841" />
-<img width="1536" height="816" alt="image" src="https://github.com/user-attachments/assets/03c39fdf-0cf0-4c77-9a35-f3efb053d105" />
+## kết quả giao diện buổi 1
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/840896bd-26c9-4a01-b98b-5958d7eabd7c" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/4b4b791a-4136-434f-8b70-172be0e20147" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/7cf578d0-adc9-4aa6-9890-00e8d47d8373" />
+<img width="1900" height="1067" alt="image" src="https://github.com/user-attachments/assets/2d3a2a50-dc14-4f17-8808-95d0529af085" />
+
+
+
+
