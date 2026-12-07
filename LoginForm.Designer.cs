@@ -1,0 +1,194 @@
+#nullable disable
+
+namespace BadmintonCourtManager;
+
+partial class LoginForm
+{
+    private System.ComponentModel.IContainer components = null;
+    private System.Windows.Forms.Panel card;
+    private System.Windows.Forms.Label brandLabel;
+    private System.Windows.Forms.Label titleLabel;
+    private System.Windows.Forms.Label subtitleLabel;
+    private System.Windows.Forms.Label usernameLabel;
+    private System.Windows.Forms.TextBox usernameTextBox;
+    private System.Windows.Forms.Label passwordLabel;
+    private System.Windows.Forms.LinkLabel forgotPasswordLink;
+    private System.Windows.Forms.TextBox passwordTextBox;
+    private System.Windows.Forms.Button signInButton;
+    private System.Windows.Forms.Label dividerLabel;
+    private System.Windows.Forms.Button googleButton;
+    private System.Windows.Forms.Label noteLabel;
+
+    protected override void Dispose(bool disposing)
+    {
+        if (disposing && (components != null))
+        {
+            components.Dispose();
+        }
+
+        base.Dispose(disposing);
+    }
+
+    private void InitializeComponent()
+    {
+        components = new System.ComponentModel.Container();
+        card = new System.Windows.Forms.Panel();
+        brandLabel = new System.Windows.Forms.Label();
+        titleLabel = new System.Windows.Forms.Label();
+        subtitleLabel = new System.Windows.Forms.Label();
+        usernameLabel = new System.Windows.Forms.Label();
+        usernameTextBox = new System.Windows.Forms.TextBox();
+        passwordLabel = new System.Windows.Forms.Label();
+        forgotPasswordLink = new System.Windows.Forms.LinkLabel();
+        passwordTextBox = new System.Windows.Forms.TextBox();
+        signInButton = new System.Windows.Forms.Button();
+        dividerLabel = new System.Windows.Forms.Label();
+        googleButton = new System.Windows.Forms.Button();
+        noteLabel = new System.Windows.Forms.Label();
+        card.SuspendLayout();
+        SuspendLayout();
+        card.BackColor = System.Drawing.Color.White;
+        card.Controls.Add(noteLabel);
+        card.Controls.Add(googleButton);
+        card.Controls.Add(dividerLabel);
+        card.Controls.Add(signInButton);
+        card.Controls.Add(passwordTextBox);
+        card.Controls.Add(forgotPasswordLink);
+        card.Controls.Add(passwordLabel);
+        card.Controls.Add(usernameTextBox);
+        card.Controls.Add(usernameLabel);
+        card.Controls.Add(subtitleLabel);
+        card.Controls.Add(titleLabel);
+        card.Controls.Add(brandLabel);
+        card.Location = new System.Drawing.Point(38, 44);
+        card.Name = "card";
+        card.Padding = new System.Windows.Forms.Padding(30);
+        card.Size = new System.Drawing.Size(404, 552);
+        card.TabIndex = 0;
+        brandLabel.AutoSize = true;
+        brandLabel.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+        brandLabel.ForeColor = System.Drawing.Color.FromArgb(35, 43, 45);
+        brandLabel.Location = new System.Drawing.Point(30, 30);
+        brandLabel.Name = "brandLabel";
+        brandLabel.Size = new System.Drawing.Size(201, 21);
+        brandLabel.TabIndex = 0;
+        brandLabel.Text = "◉  Quản lý sân cầu lông";
+        titleLabel.AutoSize = true;
+        titleLabel.Font = new System.Drawing.Font("Segoe UI", 19F, System.Drawing.FontStyle.Bold);
+        titleLabel.ForeColor = System.Drawing.Color.FromArgb(35, 43, 45);
+        titleLabel.Location = new System.Drawing.Point(30, 92);
+        titleLabel.Name = "titleLabel";
+        titleLabel.Size = new System.Drawing.Size(112, 36);
+        titleLabel.TabIndex = 1;
+        titleLabel.Text = "Đăng nhập";
+        subtitleLabel.AutoSize = true;
+        subtitleLabel.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+        subtitleLabel.ForeColor = System.Drawing.Color.FromArgb(102, 113, 116);
+        subtitleLabel.Location = new System.Drawing.Point(30, 132);
+        subtitleLabel.Name = "subtitleLabel";
+        subtitleLabel.Size = new System.Drawing.Size(248, 17);
+        subtitleLabel.TabIndex = 2;
+        subtitleLabel.Text = "Nhập thông tin tài khoản nhân viên.";
+        usernameLabel.AutoSize = true;
+        usernameLabel.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+        usernameLabel.ForeColor = System.Drawing.Color.FromArgb(35, 43, 45);
+        usernameLabel.Location = new System.Drawing.Point(30, 188);
+        usernameLabel.Name = "usernameLabel";
+        usernameLabel.Size = new System.Drawing.Size(108, 17);
+        usernameLabel.TabIndex = 3;
+        usernameLabel.Text = "Tên đăng nhập";
+        usernameTextBox.BackColor = System.Drawing.Color.White;
+        usernameTextBox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+        usernameTextBox.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+        usernameTextBox.Location = new System.Drawing.Point(30, 214);
+        usernameTextBox.Multiline = true;
+        usernameTextBox.Name = "usernameTextBox";
+        usernameTextBox.PlaceholderText = "Nhập tên đăng nhập";
+        usernameTextBox.Size = new System.Drawing.Size(344, 40);
+        usernameTextBox.TabIndex = 4;
+        passwordLabel.AutoSize = true;
+        passwordLabel.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+        passwordLabel.ForeColor = System.Drawing.Color.FromArgb(35, 43, 45);
+        passwordLabel.Location = new System.Drawing.Point(30, 272);
+        passwordLabel.Name = "passwordLabel";
+        passwordLabel.Size = new System.Drawing.Size(64, 17);
+        passwordLabel.TabIndex = 5;
+        passwordLabel.Text = "Mật khẩu";
+        forgotPasswordLink.ActiveLinkColor = System.Drawing.Color.FromArgb(15, 118, 110);
+        forgotPasswordLink.AutoSize = true;
+        forgotPasswordLink.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+        forgotPasswordLink.LinkColor = System.Drawing.Color.FromArgb(13, 148, 136);
+        forgotPasswordLink.Location = new System.Drawing.Point(275, 274);
+        forgotPasswordLink.Name = "forgotPasswordLink";
+        forgotPasswordLink.Size = new System.Drawing.Size(99, 15);
+        forgotPasswordLink.TabIndex = 6;
+        forgotPasswordLink.TabStop = true;
+        forgotPasswordLink.Text = "Quên mật khẩu?";
+        passwordTextBox.BackColor = System.Drawing.Color.White;
+        passwordTextBox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+        passwordTextBox.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+        passwordTextBox.Location = new System.Drawing.Point(30, 298);
+        passwordTextBox.Multiline = true;
+        passwordTextBox.Name = "passwordTextBox";
+        passwordTextBox.PlaceholderText = "Nhập mật khẩu";
+        passwordTextBox.Size = new System.Drawing.Size(344, 40);
+        passwordTextBox.TabIndex = 7;
+        passwordTextBox.UseSystemPasswordChar = true;
+        signInButton.BackColor = System.Drawing.Color.FromArgb(15, 118, 110);
+        signInButton.FlatAppearance.BorderSize = 0;
+        signInButton.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(13, 148, 136);
+        signInButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+        signInButton.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+        signInButton.ForeColor = System.Drawing.Color.White;
+        signInButton.Location = new System.Drawing.Point(30, 362);
+        signInButton.Name = "signInButton";
+        signInButton.Size = new System.Drawing.Size(344, 42);
+        signInButton.TabIndex = 8;
+        signInButton.Text = "Đăng nhập";
+        signInButton.UseVisualStyleBackColor = false;
+        dividerLabel.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+        dividerLabel.ForeColor = System.Drawing.Color.FromArgb(102, 113, 116);
+        dividerLabel.Location = new System.Drawing.Point(30, 418);
+        dividerLabel.Name = "dividerLabel";
+        dividerLabel.Size = new System.Drawing.Size(344, 24);
+        dividerLabel.TabIndex = 9;
+        dividerLabel.Text = "hoặc";
+        dividerLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+        googleButton.BackColor = System.Drawing.Color.White;
+        googleButton.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(224, 230, 230);
+        googleButton.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(244, 246, 247);
+        googleButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+        googleButton.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+        googleButton.ForeColor = System.Drawing.Color.FromArgb(35, 43, 45);
+        googleButton.Location = new System.Drawing.Point(30, 450);
+        googleButton.Name = "googleButton";
+        googleButton.Size = new System.Drawing.Size(344, 42);
+        googleButton.TabIndex = 10;
+        googleButton.Text = "Đăng nhập bằng Google";
+        googleButton.UseVisualStyleBackColor = false;
+        noteLabel.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+        noteLabel.ForeColor = System.Drawing.Color.FromArgb(102, 113, 116);
+        noteLabel.Location = new System.Drawing.Point(30, 508);
+        noteLabel.Name = "noteLabel";
+        noteLabel.Size = new System.Drawing.Size(344, 24);
+        noteLabel.TabIndex = 11;
+        noteLabel.Text = "Bản giao diện mẫu · Chưa kết nối xác thực";
+        noteLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+        AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+        AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+        BackColor = System.Drawing.Color.FromArgb(245, 247, 247);
+        ClientSize = new System.Drawing.Size(480, 640);
+        Controls.Add(card);
+        Font = new System.Drawing.Font("Segoe UI", 9.5F);
+        FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+        MaximizeBox = false;
+        MaximumSize = new System.Drawing.Size(496, 679);
+        MinimumSize = new System.Drawing.Size(496, 679);
+        Name = "LoginForm";
+        StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+        Text = "Đăng nhập · Quản lý sân cầu lông";
+        card.ResumeLayout(false);
+        card.PerformLayout();
+        ResumeLayout(false);
+    }
+}
